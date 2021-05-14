@@ -7,6 +7,7 @@
 * Faça a instalação das máquinas virtuais Linux.
 * Selecione uma das máquinas, vá em configurações > Pastas Compartilhadas > Acrescenta uma nova pasta compartilhada
 * Selecione uma pasta sua do Windows que será compartilhada com o SO do Linux
+* Desmarque as opções apenas leitura e montar automaticamente
 * Salve todas essas configurações
 <!--Colocar imagem aqui-->
 * Repita os três últimos processos descritos aqui para as outras máquinas que foram baixadas. 
