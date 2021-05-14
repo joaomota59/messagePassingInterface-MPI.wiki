@@ -3,7 +3,7 @@
 ## Montagem do Cluster
 
 * Abra o **Oracle VM VirtualBox**
-* Clique [aqui](https://drive.google.com/open?id=1NnBFK06xK9eQt6oCHq9XZdCYesFZMstm&authuser=weslley%40ufpi.edu.br&usp=drive_fs) para fazer o download das máquinas virtuais já configuradas.
+* Clique [aqui](https://drive.google.com/file/d/1Ls0aK9VIoZbdWka1UbynlR1Z9GjzfwRQ/view?usp=sharing) para fazer o download das máquinas virtuais já configuradas.
 * Faça a instalação das máquinas virtuais Linux.
 * Selecione uma das máquinas, vá em configurações > Pastas Compartilhadas > Acrescenta uma nova pasta compartilhada
 * Selecione uma pasta sua do Windows que será compartilhada com o SO do Linux
