@@ -1,29 +1,39 @@
 # Message Passing Interface - MPI
 
-## Montagem do Cluster
+## Montagem do Cluster - Fazendo as conexões entre as máquinas
 
 * Abra o **Oracle VM VirtualBox**
 * Clique [aqui](https://drive.google.com/file/d/1Ls0aK9VIoZbdWka1UbynlR1Z9GjzfwRQ/view?usp=sharing) para fazer o download das máquinas virtuais já configuradas.
 * Faça a instalação das máquinas virtuais Linux.
-* Selecione uma das máquinas, vá em configurações > Pastas Compartilhadas > Acrescenta uma nova pasta compartilhada
-* Selecione uma pasta sua do Windows que será compartilhada com o SO do Linux
-* Desmarque a opção apenas leitura e marque a opção montar automaticamente e a opção tornar permanente
+* Selecione a máquina linux OK, vá em configurações > Pastas Compartilhadas > Acrescenta uma nova pasta compartilhada com o nome cloud, marque as opções montar automaticamente e tornar permanente, desmarque a opção somente leitura.
 * Salve todas essas configurações
-<!--Colocar imagem aqui-->
-* Repita os três últimos processos descritos aqui para as outras máquinas que foram baixadas. 
-* Utilize essa mesma pasta, que foi compartilhada com cada máquina virtual, para colocar o arquivo **MPI.py**
 * Abra cada máquina virtual
 * **Login**: aluno **Senha**: 123456 
-```bash
-#Comandos:
-ssh hostname #nome da maquina atual
-su - mpiuser #fazer esse comando na maquina 1
-ssh maq2 #ssh nomeDaMaquina fazer esse comando para acessar remotamente o terminal das outras maquinas
-exit #para sair da maquina remota que foi acessada
-```
-* Nas máquinas 2, 3 e 4 faça:
-```bash
+
+* No terminal das máquinas Linux OK2, Linux OK3 e Linux OK4 faça:
+```shell
 sudo su - 
-mount -t nfs maq1:/home/mpiuser/cloud /home/mpiuser/cloud #a pasta cloud da maq1 será compartilhada com as outras maquinas
+mount -t nfs maq1:/home/mpiuser/cloud /home/mpiuser/cloud
 ```
+Esse comando acima, vai compartilhar a pasta cloud da máquina 1 com as outras máquinas 
+
+* Na máquina Linux OK, faça:
+```shell
+sudo mount -t vboxsf cloud /home/mpiuser/cloud 
+```
+Esse comando vai associar a pasta cloud que foi criada no Windows com a pasta cloud do Linux
+
+Agora para fazer qualquer edição no algoritmo basta abrir a pasta pelo windows.
+Para executar o script execute somente pela máquina Linux OK e deixe as outras ligadas.
+
+
+## Execução do Script
+* Antes de executar, extraia todo arquivo deste repositório na sua pasta cloud do windows
+* Em seguida, no linux OK, entre com o comando:
+
+```shell
+mpiexec -np 5 --hostfile maqs.txt python3 MPI.py
+```
+* Obs o numero após np significa a quantidade de processos que serão distribuídos entre as máquinas.
+* O arquivo maqs.txt contém o hostname das máquinas em que a máquina Linux OK se conectará para distribuir os processos.
 
