@@ -13,5 +13,13 @@
 * Repita os três últimos processos descritos aqui para as outras máquinas que foram baixadas. 
 * Utilize essa mesma pasta, que foi compartilhada com cada máquina virtual, para colocar o arquivo **MPI.py**
 * Abra cada máquina virtual
-* **Login**: aluno **Senha**: 123456  
+* **Login**: aluno **Senha**: 123456 
+```bash
+#Comandos:
+ssh hostname #nome da maquina atual
+su -mpiuser #fazer esse comando na maquina 1
+ssh maq2 #ssh nomeDaMaquina fazer esse comando para acessar remotamente o terminal das outras maquinas
+
+
+```
 
