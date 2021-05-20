@@ -21,9 +21,9 @@ su - mpiuser #fazer esse comando na maquina 1
 ssh maq2 #ssh nomeDaMaquina fazer esse comando para acessar remotamente o terminal das outras maquinas
 exit #para sair da maquina remota que foi acessada
 ```
-* Nas máquinas 2,3 e 4 faça:
+* Nas máquinas 2, 3 e 4 faça:
 ```bash
 sudo su - 
-mount -t nfs maq1:/home/mpiuser/cloud /home/mpiuser/cloud
+mount -t nfs maq1:/home/mpiuser/cloud /home/mpiuser/cloud #a pasta cloud da maq1 será compartilhada com as outras maquinas
 ```
 
