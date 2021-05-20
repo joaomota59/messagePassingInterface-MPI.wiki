@@ -10,7 +10,7 @@
 * Abra cada máquina virtual
 * **Login**: aluno **Senha**: 123456 
 
-* No terminal das máquinas Linux OK2, Linux OK3 e Linux OK4 faça:
+* No terminal das máquinas Linux OK2, Linux OK3 e Linux OK4, faça:
 ```shell
 sudo su - 
 mount -t nfs maq1:/home/mpiuser/cloud /home/mpiuser/cloud
