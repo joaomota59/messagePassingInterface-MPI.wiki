@@ -17,7 +17,7 @@
 ```bash
 #Comandos:
 ssh hostname #nome da maquina atual
-su -mpiuser #fazer esse comando na maquina 1
+su - mpiuser #fazer esse comando na maquina 1
 ssh maq2 #ssh nomeDaMaquina fazer esse comando para acessar remotamente o terminal das outras maquinas
 exit #para sair da maquina remota que foi acessada
 
